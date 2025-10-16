@@ -1,1 +1,2 @@
 # CardapioDigital
+Feito em React
