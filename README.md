@@ -18,3 +18,11 @@ Treinar conceitos fundamentais do React:
 ```bash
 npm install
 npm run dev
+
+🚀 Próximos Passos
+
+Carrinho funcional
+
+Sistema de categorias
+
+Tema dark/light
